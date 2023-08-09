@@ -28,7 +28,7 @@
                             </div>
                             <div class="col-md-12">
                                 <div class="form-group">
-                                    <label class="form-control-label" for="description">Club Details</label>
+                                    <label class="form-control-label" for="description">Club <Details></Details></label>
                                     <textarea type="text" id="description" class="form-control description radius @error('description') is-invalid @enderror"
                                               name="description" placeholder="Try 10" rows="6">{{ $course->description }}</textarea>
                                     @error('description')
